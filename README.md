@@ -8,7 +8,7 @@ Clone this repo and then do the following in Google Chrome.
 - Open chrome://extensions/
 - Enable Developer mode (top right)
 - Click Load unpacked
-- Select the ai-replacer/ directory
+- Select the linkedin-ai-replacer/ directory
 - Refresh any webpage
 
 You should immediately see:
